@@ -549,7 +549,7 @@ class _BrankasSandiScreenState extends State<BrankasSandiScreen> {
                           ),
                         );
 
-                        Future.delayed(Duration(seconds: waktuTunggu), () async {
+                        Future.delayed(Duration(days: waktuTunggu), () async {
                           await FCMService.kirimNotifikasiPengingat(
                          '⏰ Waktunya Ganti Sandi!',
                           'Sandi ${item.platform} Anda sudah usang. Segera ganti untuk menjaga keamanan!',
